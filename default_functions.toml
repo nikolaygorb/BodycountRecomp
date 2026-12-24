@@ -1,0 +1,14 @@
+# Manual function boundaries for addresses that the auto-analyzer didn't
+# discover as functions on its own (only reached via plain `b`, not `bl`,
+# so no call-graph edge pointed at them). Leaving the table empty lets
+# codegen find the natural boundaries itself (size=0 -> discover via region).
+#
+# Found via: rexglue codegen (UnresolvedCall errors during Validate phase).
+
+[functions]
+0x8254B178 = {}
+0x8254B218 = {}
+0x8254B358 = {}
+
+# gameplay
+0x82D04AF8 = {}

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Bodycount Recomp",
+  "repo": "nikolaygorb/BodycountRecomp",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Your own copy of Bodycount (Xbox 360): the disc image (.iso) or its extracted folder with default.xex.",
+      "help": "Title ID 434D0839, Media ID 41DAC51E. The game files are unpacked into the game's assets folder.",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "iso"
+          ]
+        },
+        {
+          "type": "folder"
+        }
+      ],
+      "check": {
+        "ids": [
+          "434D0839"
+        ]
+      },
+      "extract": "xdvdfs",
+      "into": "assets",
+      "contains": [
+        "default.xex"
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "bodycountrecomp_launcher.exe",
+      "bodycountrecomp_launcher"
+    ],
+    "env": {
+      "REX_USER_DATA_ROOT": "{data}/user",
+      "REX_CACHE_ROOT": "{data}/cache"
+    }
+  },
+  "system": {
+    "windows": {
+      "version": "11",
+      "graphics": {
+        "vulkan": "1.1",
+        "d3d12": "11_0",
+        "d3d11": "11_0"
+      }
+    },
+    "linux": {
+      "glibc": "2.43",
+      "graphics": {
+        "vulkan": "1.1"
+      }
+    }
+  },
+  "saves": [
+    "{data}/user"
+  ],
+  "folders": {
+    "logs": [
+      {
+        "path": "{install}/logs"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "logs",
+      "label": "Open Logs Folder",
+      "open": "logs",
+      "help": "If the game crashes, attach the newest .log from this folder to your GitHub issue."
+    }
+  ],
+  "looks": {
+    "allowed": false,
+    "reason": "The game has its own renderer, upscalers and frame generation; injected post-processing is not supported."
+  }
+}

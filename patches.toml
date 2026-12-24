@@ -1,0 +1,36 @@
+# Mid-function hooks. Handlers are in src/ (search by name).
+
+[[midasm_hook]]
+address = 0x82BB8238
+name = "BodycountAnimationSubsteps"
+registers = ["r30", "f1"]
+
+[[midasm_hook]]
+address = 0x82BE84D0
+name = "BodycountFrameStep"
+registers = ["f1"]
+
+[[midasm_hook]]
+address = 0x82B4D978
+name = "BodycountPerFrameShare"
+registers = ["f0"]
+
+[[midasm_hook]]
+address = 0x82B7B7D0
+name = "BodycountPerFrameAmount"
+registers = ["f0"]
+
+[[midasm_hook]]
+address = 0x82DFD320
+name = "BodycountFrameStep"
+registers = ["f0"]
+
+[[midasm_hook]]
+address = 0x82E01BBC
+name = "BodycountFrameStep"
+registers = ["f0"]
+
+[[midasm_hook]]
+address = 0x82CB1350
+name = "BodycountShortestTurn"
+registers = ["f12"]
