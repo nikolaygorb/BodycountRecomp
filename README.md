@@ -23,6 +23,14 @@ A static recompilation of [**Bodycount**](https://en.wikipedia.org/wiki/Bodycoun
 - **PC Settings**: **Options > PC Settings** in the main and pause menus edits display, graphics, controls, key bindings and game settings. **Apply** saves them to the files the launcher uses; `*` marks settings that need a restart.
 - **Exit Game**: an entry in the main menu that closes the game.
 
+## Project completion
+
+The project has reached its intended final state and is playable from start to finish.
+
+As a personal hobby project, it is maintained on a best-effort basis, with fixes and improvements made as time permits.
+
+Bug reports are welcome. Please follow the README instructions before reporting an issue and include relevant logs, reproduction steps, and system specifications. Individual technical support is not provided.
+
 ## Required game copy
 
 Retail Xbox 360 disc of **Bodycount**, this exact release (addresses are hardcoded):
